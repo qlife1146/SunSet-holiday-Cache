@@ -1,0 +1,29 @@
+name: Update Holidays
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # KST 03:00
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - run: node scripts/update-holidays.js
+        env:
+          CALENDARIFIC_API_KEY: ${{ secrets.CALENDARIFIC_API_KEY }}
+
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add holidays
+          git diff --cached --quiet || git commit -m "Update holiday cache"
+          git push

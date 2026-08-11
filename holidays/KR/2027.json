@@ -8,6 +8,13 @@
   },
   {
     "date": "2027-02-06",
+    "title": "Seollal Holiday",
+    "type": [
+      "National holiday"
+    ]
+  },
+  {
+    "date": "2027-02-07",
     "title": "Seollal",
     "type": [
       "National holiday"
@@ -16,6 +23,13 @@
   {
     "date": "2027-02-08",
     "title": "Seollal Holiday",
+    "type": [
+      "National holiday"
+    ]
+  },
+  {
+    "date": "2027-02-09",
+    "title": "Day off for Seollal",
     "type": [
       "National holiday"
     ]
@@ -30,6 +44,13 @@
   {
     "date": "2027-05-01",
     "title": "Labor Day",
+    "type": [
+      "National holiday"
+    ]
+  },
+  {
+    "date": "2027-05-03",
+    "title": "Day off for Labor Day",
     "type": [
       "National holiday"
     ]
@@ -63,8 +84,22 @@
     ]
   },
   {
+    "date": "2027-07-19",
+    "title": "Day off for Constitution Day",
+    "type": [
+      "National holiday"
+    ]
+  },
+  {
     "date": "2027-08-15",
     "title": "Liberation Day",
+    "type": [
+      "National holiday"
+    ]
+  },
+  {
+    "date": "2027-08-16",
+    "title": "Day off for Liberation Day",
     "type": [
       "National holiday"
     ]
@@ -98,6 +133,13 @@
     ]
   },
   {
+    "date": "2027-10-04",
+    "title": "Day off for National Foundation Day",
+    "type": [
+      "National holiday"
+    ]
+  },
+  {
     "date": "2027-10-09",
     "title": "Hangeul Proclamation Day",
     "type": [
@@ -114,6 +156,13 @@
   {
     "date": "2027-12-25",
     "title": "Christmas Day",
+    "type": [
+      "National holiday"
+    ]
+  },
+  {
+    "date": "2027-12-27",
+    "title": "Day off for Christmas Day",
     "type": [
       "National holiday"
     ]
